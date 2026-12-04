@@ -1,8 +1,130 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#000000"><title>Vallabh Baldwa</title><meta name="description" content="Vallabh Baldwa — founder, creator, dreamer. Cogito, creo, construo."><link rel="icon" href="assets/favicon.svg" type="image/svg+xml"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400&family=Noto+Sans+Devanagari:wght@400&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css?v=quotes"></head>
-<body><main class="home"><header class="identity"><a href="./" aria-label="Vallabh Baldwa home">VALLABH BALDWA</a><p class="devanagari" lang="hi">वल्लभ बलदवा</p></header><nav class="navigation" aria-label="Main navigation"><a href="projects/">PROJECTS</a><a href="essays/">ESSAYS</a><a href="about/">ABOUT</a></nav><figure class="media"><img id="center-photo" tabindex="0" role="button" aria-label="Change center photo: double-click or press Enter" draggable="false" src="assets/light.jpg" alt="Soft blue, violet and gold light against black" fetchpriority="high"></figure><button class="bio quote" id="home-quote" type="button" title="Click to switch quote" aria-live="polite">“Escape competition through authenticity.” — Naval</button><nav class="social" aria-label="Social and business links"><a href="https://www.linkedin.com/in/vallabhb/" target="_blank" rel="noopener noreferrer">LINKEDIN</a><a href="https://www.instagram.com/vallabhbaldwa/" target="_blank" rel="noopener noreferrer">INSTAGRAM</a><a href="https://www.instagram.com/vallabhbeta/" target="_blank" rel="noopener noreferrer">PHOTO ARCHIVE</a><a href="https://pixieclothingusa.com/" target="_blank" rel="noopener noreferrer">PIXIE USA</a></nav></main><script src="photo.js"></script><script src="quotes.js"></script></body></html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#050714"><title>Vallabh Baldwa</title><meta name="description" content="Vallabh Baldwa — founder, creator, dreamer. Cogito, creo, construo."><link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400&family=Noto+Sans+Devanagari:wght@400&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}html{color-scheme:dark;background:#000}body{margin:0;background:#000;color:#fff;font-family:'Geist Mono',monospace;font-size:12px;font-weight:400;line-height:1.35}a{color:inherit;text-decoration:none;text-underline-offset:4px;text-decoration-thickness:1px}a:hover,a:focus-visible{text-decoration:underline}a:focus-visible{outline:1px solid #fff;outline-offset:6px}p,figure{margin:0}.home{min-height:100svh;position:relative;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:auto 1fr auto;padding:4.5vh 6vw;gap:28px}.identity,.navigation,.bio,.social{z-index:1}.identity{grid-column:1;grid-row:1}.devanagari{font-family:'Noto Sans Devanagari',sans-serif;font-size:14px;margin-top:7px;line-height:1.5}.navigation{grid-column:2;grid-row:1;display:flex;gap:24px;justify-self:end;align-items:start}.media{grid-column:1 / -1;grid-row:2;display:flex;align-items:center;justify-content:center;min-height:0}.media img{display:block;width:auto;height:62svh;max-width:100%;object-fit:contain}.bio{grid-column:1;grid-row:3;align-self:end}.social{grid-column:2;grid-row:3;justify-self:end;align-self:end;display:flex;flex-direction:column;align-items:flex-start;gap:5px;min-width:225px}.navigation{min-width:225px}.home{animation:appear .7s ease-out}@keyframes appear{from{opacity:0}to{opacity:1}}@media(min-width:1600px){body{font-size:14px}.social,.navigation{min-width:280px}}@media(max-width:650px){body{font-size:10px}.home{padding:26px 22px;gap:22px;grid-template-columns:minmax(0,1fr) auto}.navigation{min-width:0;gap:12px;font-size:10px}.social{min-width:0;font-size:10px;gap:8px}.bio{max-width:190px;font-size:10px;line-height:1.5}.devanagari{font-size:13px}.media img{height:56svh;max-height:560px;width:100%;object-fit:contain}}@media(max-width:370px){.home{padding:22px 16px}.navigation{gap:8px;font-size:9px}.bio{max-width:150px}.social{font-size:9px}}@media(prefers-reduced-motion:reduce){.home{animation:none}}
+.social{display:grid;grid-template-columns:max-content max-content;grid-template-rows:repeat(2,auto);grid-auto-flow:column;align-items:baseline;column-gap:36px;row-gap:5px}.social a:nth-child(n+3){justify-self:end;text-align:right}.bio em{font-style:italic}@media(max-width:650px){.social{column-gap:18px;row-gap:8px}.bio{grid-column:1 / -1;grid-row:3;max-width:none}.social{grid-column:1 / -1;grid-row:4}}
+a:hover,a:focus-visible{color:rgba(255,255,255,.65);text-decoration-color:currentColor}@media(forced-colors:active){a:hover,a:focus-visible{background:none;color:LinkText;text-decoration-color:LinkText}}
+
+
+.media img{user-select:none;-webkit-user-select:none;touch-action:manipulation}.media img:focus-visible{outline:1px solid rgba(255,255,255,.65);outline-offset:6px}
+.quote{display:block;background:none;border:0;padding:0;text-align:left;color:inherit;font:inherit;line-height:1.6;max-width:470px;min-height:3.2em}.quote:hover{color:rgba(255,255,255,.65)}.quote:focus-visible{outline:1px solid #36a9ff;outline-offset:6px}@media(max-width:650px){.quote{max-width:100%}}
+
+html,body{background:#080f1d}.home{isolation:isolate;min-height:100svh;font-size:14px}
+#sky{position:fixed;inset:0;width:100%;height:100%;z-index:-2;background:radial-gradient(ellipse at 50% 50%,#263853,#080b1c 65%)}
+.home:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;background:linear-gradient(180deg,transparent 65%,rgba(1,3,9,.12) 100%)}
+.identity,.navigation,.social,.quote{color:#f1f2f6;text-shadow:0 1px 10px #030512}
+.sky-touch{grid-column:1/-1;grid-row:2;border:0;background:none;min-height:48svh;width:100%;padding:0;touch-action:manipulation;cursor:default;outline:none}
+.sky-touch:focus-visible{outline:1px solid #ffffff60;outline-offset:-20px;border-radius:36px}
 
 
 
 
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+@media(max-width:650px){.home{font-size:12px;padding:28px 24px 58px}.navigation{font-size:11px;gap:14px}.social,.quote{font-size:12px}.sky-touch{min-height:45svh}.identity>a{font-size:12px}}
 
+#landscape{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:-1}
+.identity,.navigation{ text-shadow:0 1px 8px #030712,0 0 22px #03071288 }
+.quote,.social{ text-shadow:0 1px 8px #000 }
+</style></head><body>
+<main class="home"><canvas id="sky" aria-hidden="true"></canvas><svg id="landscape" viewBox="0 0 1600 1000" preserveAspectRatio="none" aria-hidden="true"><path fill="#000" d="M 0,641.72 L 2,641.06 L 4,640.25 L 6,639.73 L 8,639.16 L 10,638.06 L 12,637.02 L 14,636.64 L 16,636.17 L 18,635.40 L 20,634.58 L 22,633.21 L 24,631.86 L 26,631.14 L 28,630.44 L 30,630.20 L 32,629.96 L 34,628.84 L 36,627.74 L 38,626.91 L 40,626.16 L 42,625.62 L 44,625.18 L 46,625.17 L 48,625.20 L 50,624.87 L 52,624.50 L 54,624.06 L 56,623.81 L 58,624.33 L 60,624.91 L 62,624.86 L 64,624.74 L 66,625.03 L 68,625.32 L 70,625.55 L 72,625.80 L 74,625.96 L 76,626.18 L 78,626.27 L 80,626.44 L 82,626.91 L 84,627.44 L 86,627.70 L 88,627.99 L 90,628.61 L 92,629.20 L 94,629.75 L 96,630.17 L 98,630.33 L 100,630.52 L 102,630.41 L 104,630.50 L 106,631.43 L 108,632.57 L 110,634.11 L 112,635.67 L 114,636.56 L 116,637.27 L 118,637.83 L 120,638.25 L 122,638.53 L 124,638.79 L 126,639.29 L 128,639.85 L 130,640.24 L 132,640.63 L 134,641.21 L 136,641.75 L 138,641.95 L 140,642.24 L 142,642.53 L 144,643.01 L 146,644.10 L 148,645.29 L 150,646.20 L 152,647.16 L 154,648.75 L 156,650.35 L 158,651.61 L 160,653.08 L 162,654.82 L 164,656.59 L 166,657.93 L 168,659.14 L 170,660.53 L 172,661.67 L 174,662.44 L 176,663.11 L 178,663.50 L 180,663.94 L 182,665.32 L 184,666.82 L 186,667.74 L 188,668.63 L 190,669.40 L 192,670.07 L 194,670.97 L 196,671.73 L 198,671.95 L 200,672.13 L 202,672.65 L 204,673.17 L 206,673.90 L 208,674.66 L 210,675.33 L 212,676.14 L 214,676.78 L 216,677.48 L 218,678.53 L 220,679.56 L 222,680.40 L 224,681.14 L 226,681.86 L 228,682.54 L 230,683.31 L 232,684.15 L 234,684.87 L 236,685.68 L 238,686.65 L 240,687.64 L 242,688.37 L 244,689.10 L 246,690.35 L 248,691.62 L 250,692.57 L 252,693.54 L 254,694.43 L 256,695.34 L 258,696.36 L 260,697.39 L 262,698.36 L 264,699.32 L 266,700.43 L 268,701.59 L 270,702.63 L 272,703.80 L 274,705.42 L 276,707.34 L 278,709.60 L 280,711.95 L 282,713.53 L 284,714.94 L 286,716.58 L 288,717.85 L 290,718.77 L 292,719.49 L 294,720.12 L 296,720.75 L 298,721.76 L 300,723.05 L 302,724.29 L 304,725.69 L 306,727.07 L 308,728.41 L 310,730.01 L 312,731.37 L 314,732.46 L 316,733.43 L 318,734.13 L 320,734.81 L 322,735.11 L 324,735.50 L 326,736.69 L 328,737.87 L 330,738.42 L 332,738.96 L 334,739.84 L 336,740.68 L 338,741.16 L 340,741.69 L 342,742.65 L 344,743.65 L 346,744.71 L 348,745.69 L 350,746.47 L 352,747.06 L 354,747.52 L 356,747.80 L 358,747.77 L 360,747.77 L 362,748.09 L 364,748.65 L 366,749.02 L 368,749.62 L 370,750.89 L 372,752.20 L 374,753.19 L 376,754.02 L 378,754.86 L 380,755.50 L 382,755.76 L 384,755.96 L 386,756.50 L 388,757.10 L 390,757.06 L 392,757.08 L 394,757.81 L 396,758.51 L 398,759.15 L 400,759.79 L 402,759.96 L 404,760.16 L 406,760.67 L 408,761.26 L 410,761.88 L 412,762.46 L 414,763.25 L 416,763.90 L 418,763.73 L 420,763.55 L 422,764.08 L 424,764.59 L 426,765.02 L 428,765.43 L 430,765.32 L 432,765.19 L 434,765.65 L 436,766.10 L 438,765.90 L 440,765.70 L 442,766.43 L 444,767.13 L 446,766.95 L 448,766.79 L 450,767.40 L 452,768.08 L 454,768.55 L 456,769.16 L 458,769.68 L 460,770.30 L 462,771.39 L 464,772.49 L 466,773.40 L 468,774.22 L 470,775.06 L 472,775.98 L 474,776.44 L 476,776.88 L 478,777.88 L 480,778.74 L 482,779.32 L 484,779.62 L 486,779.33 L 488,778.97 L 490,778.90 L 492,778.97 L 494,779.16 L 496,779.54 L 498,780.34 L 500,781.17 L 502,781.37 L 504,781.55 L 506,782.07 L 508,782.57 L 510,783.22 L 512,783.98 L 514,784.91 L 516,785.82 L 518,786.77 L 520,787.57 L 522,787.79 L 524,787.84 L 526,787.69 L 528,787.50 L 530,787.51 L 532,787.62 L 534,788.24 L 536,788.93 L 538,789.18 L 540,789.45 L 542,790.02 L 544,790.55 L 546,790.57 L 548,790.49 L 550,790.61 L 552,790.71 L 554,791.23 L 556,791.77 L 558,791.98 L 560,792.22 L 562,791.96 L 564,791.72 L 566,792.11 L 568,792.46 L 570,792.50 L 572,792.45 L 574,792.39 L 576,792.40 L 578,792.59 L 580,792.81 L 582,793.07 L 584,793.30 L 586,792.93 L 588,792.43 L 590,792.66 L 592,792.89 L 594,792.74 L 596,792.71 L 598,792.43 L 600,792.24 L 602,792.32 L 604,792.38 L 606,792.49 L 608,792.61 L 610,792.85 L 612,793.12 L 614,793.69 L 616,794.23 L 618,794.05 L 620,793.84 L 622,794.12 L 624,794.36 L 626,794.34 L 628,794.49 L 630,794.73 L 632,794.94 L 634,795.25 L 636,795.34 L 638,794.88 L 640,794.13 L 642,793.36 L 644,792.50 L 646,791.57 L 648,790.74 L 650,790.29 L 652,790.08 L 654,789.65 L 656,789.32 L 658,789.22 L 660,789.05 L 662,789.00 L 664,788.73 L 666,787.97 L 668,787.14 L 670,786.53 L 672,785.96 L 674,785.18 L 676,784.53 L 678,784.21 L 680,784.07 L 682,784.12 L 684,784.19 L 686,784.53 L 688,784.75 L 690,784.32 L 692,783.87 L 694,783.96 L 696,784.05 L 698,783.47 L 700,782.87 L 702,782.32 L 704,781.69 L 706,781.46 L 708,781.16 L 710,780.50 L 712,779.82 L 714,779.33 L 716,778.84 L 718,777.68 L 720,776.44 L 722,775.84 L 724,775.26 L 726,774.33 L 728,773.51 L 730,773.39 L 732,773.35 L 734,772.58 L 736,771.83 L 738,771.65 L 740,771.45 L 742,771.32 L 744,771.25 L 746,770.47 L 748,769.73 L 750,770.00 L 752,770.25 L 754,769.72 L 756,769.19 L 758,768.74 L 760,768.32 L 762,768.12 L 764,767.94 L 766,767.74 L 768,767.54 L 770,767.72 L 772,767.88 L 774,767.73 L 776,767.66 L 778,767.56 L 780,767.62 L 782,767.66 L 784,767.68 L 786,768.13 L 788,768.59 L 790,768.84 L 792,769.14 L 794,769.55 L 796,769.89 L 798,769.83 L 800,769.73 L 802,770.18 L 804,770.65 L 806,770.53 L 808,770.57 L 810,771.49 L 812,772.48 L 814,773.16 L 816,773.73 L 818,773.88 L 820,773.76 L 822,773.63 L 824,773.38 L 826,773.29 L 828,773.16 L 830,772.69 L 832,772.26 L 834,772.12 L 836,771.92 L 838,771.71 L 840,771.44 L 842,770.85 L 844,770.21 L 846,769.85 L 848,769.45 L 850,768.65 L 852,767.79 L 854,766.86 L 856,765.89 L 858,765.36 L 860,764.79 L 862,763.76 L 864,762.71 L 866,761.83 L 868,760.96 L 870,760.14 L 872,759.37 L 874,758.30 L 876,757.30 L 878,756.48 L 880,755.67 L 882,755.36 L 884,754.99 L 886,754.02 L 888,753.11 L 890,752.37 L 892,751.58 L 894,750.95 L 896,750.21 L 898,748.92 L 900,747.35 L 902,745.54 L 904,743.64 L 906,742.23 L 908,740.94 L 910,739.22 L 912,737.70 L 914,736.99 L 916,736.34 L 918,734.85 L 920,733.38 L 922,732.40 L 924,731.43 L 926,731.03 L 928,730.81 L 930,729.90 L 932,729.02 L 934,728.89 L 936,728.67 L 938,727.75 L 940,726.82 L 942,726.53 L 944,726.22 L 946,725.31 L 948,724.40 L 950,723.66 L 952,722.69 L 954,721.49 L 956,720.18 L 958,719.10 L 960,718.10 L 962,717.14 L 964,716.40 L 966,715.30 L 968,714.30 L 970,713.76 L 972,713.16 L 974,712.46 L 976,711.56 L 978,710.53 L 980,709.48 L 982,708.56 L 984,707.68 L 986,706.78 L 988,705.97 L 990,705.11 L 992,704.39 L 994,704.12 L 996,703.94 L 998,703.74 L 1000,703.57 L 1002,702.85 L 1004,702.19 L 1006,701.95 L 1008,701.77 L 1010,701.74 L 1012,701.78 L 1014,701.84 L 1016,701.84 L 1018,702.03 L 1020,702.14 L 1022,701.69 L 1024,701.27 L 1026,701.36 L 1028,701.58 L 1030,701.63 L 1032,701.74 L 1034,701.54 L 1036,701.22 L 1038,701.06 L 1040,700.62 L 1042,699.86 L 1044,699.01 L 1046,698.35 L 1048,697.60 L 1050,696.72 L 1052,695.78 L 1054,694.46 L 1056,693.13 L 1058,691.85 L 1060,690.56 L 1062,689.14 L 1064,687.70 L 1066,686.81 L 1068,685.91 L 1070,684.60 L 1072,683.31 L 1074,681.84 L 1076,680.44 L 1078,679.54 L 1080,678.69 L 1082,677.72 L 1084,676.65 L 1086,675.62 L 1088,674.64 L 1090,673.56 L 1092,672.66 L 1094,671.54 L 1096,670.64 L 1098,670.41 L 1100,670.20 L 1102,669.69 L 1104,668.99 L 1106,668.28 L 1108,667.26 L 1110,666.06 L 1112,664.79 L 1114,663.43 L 1116,662.22 L 1118,660.86 L 1120,659.78 L 1122,659.71 L 1124,659.73 L 1126,658.97 L 1128,658.16 L 1130,657.80 L 1132,657.23 L 1134,655.81 L 1136,654.27 L 1138,652.95 L 1140,651.66 L 1142,650.82 L 1144,650.15 L 1146,649.39 L 1148,648.64 L 1150,647.45 L 1152,646.24 L 1154,645.82 L 1156,645.38 L 1158,644.27 L 1160,643.37 L 1162,643.24 L 1164,643.20 L 1166,642.41 L 1168,641.52 L 1170,640.70 L 1172,639.68 L 1174,638.69 L 1176,637.66 L 1178,636.54 L 1180,635.50 L 1182,635.11 L 1184,634.89 L 1186,634.19 L 1188,633.58 L 1190,633.37 L 1192,633.18 L 1194,632.71 L 1196,632.17 L 1198,631.71 L 1200,631.12 L 1202,629.83 L 1204,628.54 L 1206,627.94 L 1208,627.45 L 1210,627.23 L 1212,626.92 L 1214,626.31 L 1216,625.67 L 1218,624.91 L 1220,624.23 L 1222,624.01 L 1224,623.92 L 1226,623.50 L 1228,623.11 L 1230,622.73 L 1232,622.31 L 1234,622.05 L 1236,621.69 L 1238,621.21 L 1240,620.75 L 1242,620.57 L 1244,620.36 L 1246,619.57 L 1248,618.68 L 1250,618.25 L 1252,617.74 L 1254,617.06 L 1256,616.33 L 1258,615.39 L 1260,614.42 L 1262,613.09 L 1264,611.62 L 1266,610.67 L 1268,609.67 L 1270,608.27 L 1272,606.92 L 1274,605.84 L 1276,604.88 L 1278,604.05 L 1280,603.29 L 1282,602.89 L 1284,602.49 L 1286,601.36 L 1288,600.18 L 1290,599.33 L 1292,598.58 L 1294,598.12 L 1296,597.73 L 1298,597.53 L 1300,597.39 L 1302,596.86 L 1304,596.44 L 1306,596.61 L 1308,596.89 L 1310,596.64 L 1312,596.49 L 1314,597.07 L 1316,597.70 L 1318,598.06 L 1320,598.47 L 1322,599.14 L 1324,599.85 L 1326,600.24 L 1328,600.70 L 1330,601.34 L 1332,602.00 L 1334,603.19 L 1336,604.33 L 1338,604.84 L 1340,605.25 L 1342,605.82 L 1344,606.36 L 1346,606.42 L 1348,606.45 L 1350,607.16 L 1352,607.86 L 1354,608.32 L 1356,608.56 L 1358,608.17 L 1360,607.71 L 1362,607.36 L 1364,607.12 L 1366,607.17 L 1368,607.15 L 1370,606.99 L 1372,606.67 L 1374,606.74 L 1376,606.71 L 1378,605.60 L 1380,604.59 L 1382,604.38 L 1384,604.24 L 1386,604.37 L 1388,604.35 L 1390,603.57 L 1392,602.45 L 1394,601.11 L 1396,599.64 L 1398,598.56 L 1400,597.49 L 1402,596.23 L 1404,595.13 L 1406,593.96 L 1408,592.77 L 1410,591.87 L 1412,591.02 L 1414,590.01 L 1416,589.10 L 1418,588.32 L 1420,587.64 L 1422,587.30 L 1424,587.00 L 1426,586.23 L 1428,585.45 L 1430,584.83 L 1432,584.24 L 1434,584.11 L 1436,584.03 L 1438,583.50 L 1440,582.92 L 1442,582.53 L 1444,581.94 L 1446,581.07 L 1448,580.01 L 1450,578.72 L 1452,577.40 L 1454,575.66 L 1456,574.06 L 1458,573.62 L 1460,573.24 L 1462,572.15 L 1464,571.08 L 1466,570.37 L 1468,569.62 L 1470,568.44 L 1472,567.34 L 1474,566.57 L 1476,565.88 L 1478,565.62 L 1480,565.42 L 1482,564.99 L 1484,564.52 L 1486,563.57 L 1488,562.61 L 1490,562.41 L 1492,562.32 L 1494,561.71 L 1496,561.30 L 1498,561.55 L 1500,561.86 L 1502,561.62 L 1504,561.46 L 1506,561.82 L 1508,562.25 L 1510,562.79 L 1512,563.61 L 1514,564.95 L 1516,566.33 L 1518,567.06 L 1520,567.63 L 1522,568.06 L 1524,568.48 L 1526,568.92 L 1528,569.37 L 1530,570.38 L 1532,571.39 L 1534,571.64 L 1536,571.75 L 1538,571.87 L 1540,571.86 L 1542,572.08 L 1544,572.32 L 1546,572.66 L 1548,573.18 L 1550,573.88 L 1552,574.65 L 1554,574.89 L 1556,575.06 L 1558,575.28 L 1560,575.26 L 1562,575.28 L 1564,574.93 L 1566,573.92 L 1568,572.82 L 1570,571.83 L 1572,570.98 L 1574,570.75 L 1576,570.72 L 1578,570.07 L 1580,569.43 L 1582,569.35 L 1584,569.08 L 1586,568.48 L 1588,567.69 L 1590,566.59 L 1592,565.43 L 1594,563.85 L 1596,562.17 L 1598,560.88 L 1600,559.53 L 1600,1000 L 0,1000 Z"/></svg>
+<header class="identity"><a href="./" aria-label="Vallabh Baldwa home">VALLABH BALDWA</a><p class="devanagari" lang="hi">&#2357;&#2354;&#2381;&#2354;&#2349; &#2348;&#2354;&#2342;&#2357;&#2366;</p></header>
+<nav class="navigation" aria-label="Main navigation"><a href="projects/">PROJECTS</a><a href="essays/">ESSAYS</a><a href="about/">ABOUT</a></nav>
+<button class="sky-touch" id="sky-touch" aria-label="Aurora sky. Double-click or double-tap anywhere to stop the animation. Press Enter or Space to stop."></button>
+<button class="bio quote" id="home-quote" type="button" title="Click to switch quote" aria-live="polite">“Escape competition through authenticity.” — Naval</button>
+<nav class="social" aria-label="Social and business links"><a href="https://www.linkedin.com/in/vallabhb/" target="_blank" rel="noopener noreferrer">LINKEDIN</a><a href="https://www.instagram.com/vallabhbaldwa/" target="_blank" rel="noopener noreferrer">INSTAGRAM</a><a href="https://www.instagram.com/vallabhbeta/" target="_blank" rel="noopener noreferrer">PHOTO ARCHIVE</a><a href="https://pixieclothingusa.com/" target="_blank" rel="noopener noreferrer">PIXIE USA</a></nav>
+</main><span class="sr-only" id="sky-status" role="status"></span>
+<script>
+const quoteButton = document.getElementById('home-quote');
+const quotes = [
+  '“Escape competition through authenticity.” — Naval',
+  '“Those who lack the courage will always find a philosophy to justify it.” — Camus'
+];
+let quoteIndex = Math.floor(Math.random() * quotes.length);
+quoteButton.textContent = quotes[quoteIndex];
+quoteButton.addEventListener('click', () => {
+  quoteIndex = (quoteIndex + 1) % quotes.length;
+  quoteButton.textContent = quotes[quoteIndex];
+});
+
+const canvas=document.getElementById('sky'),gl=canvas.getContext('webgl',{alpha:false,antialias:false,powerPreference:'low-power'});
+const vertex=`attribute vec2 position;void main(){gl_Position=vec4(position,0.,1.);}`;
+const fragment=`
+precision highp float;
+uniform vec2 resolution;uniform float time;
+float hash(vec2 p){return fract(sin(dot(p,vec2(127.1,311.7)))*43758.5453);}
+float noise(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(hash(i),hash(i+vec2(1.,0.)),f.x),mix(hash(i+vec2(0.,1.)),hash(i+1.),f.x),f.y);}
+float fbm(vec2 p){float v=0.;float a=.5;for(int i=0;i<4;i++){v+=a*noise(p);p=p*2.03+vec2(11.2,4.7);a*=.5;}return v;}
+float stars(vec2 uv,float scale,float threshold){vec2 p=uv*scale,i=floor(p),f=fract(p);vec2 at=.15+.7*vec2(hash(i+3.2),hash(i+7.8));float d=length(f-at);float size=mix(.055,.125,hash(i+19.));return (1.-smoothstep(0.,size,d))*step(threshold,hash(i))*(.22+.55*hash(i+5.));}
+vec3 curtain(vec2 uv,float layer){
+ float t=time*.045;
+ float x=uv.x;
+ // Broad diagonally rising curtains. Noise deforms the folds without a regular sine edge.
+ float drift=x*2.5+t*.10+layer*4.7;
+ float bend=fbm(vec2(x*3.2-t*.045,layer*2.8+t*.06));
+ float edge=.27+x*.28+layer*.12+(bend-.48)*.23;
+ float h=uv.y-edge;
+ float warped=drift+(fbm(vec2(x*3.8,h*2.4+t*.09))-.5)*.30;
+ float folds=noise(vec2(warped*9.,layer+time*.003));
+ float texture=fbm(vec2(warped*24.,h*.85+t*.065));
+ float height=.20+.12*noise(vec2(x*3.-t*.07,layer+4.));
+ float envelope=smoothstep(-.105,.07,h)*exp(-max(h,0.)/height);
+ envelope*=1.-smoothstep(.37,.79,h);
+ float volume=.52+.28*folds+.20*texture;
+ float core=exp(-pow((h-.055)/.12,2.));
+ float palette=.5+.5*sin(time*.055+x*4.8+layer*2.1);
+ vec3 green=vec3(.25,.88,.21),cyan=vec3(.10,.63,.69);
+ vec3 low=mix(green,cyan,smoothstep(.18,.92,palette)*.83);
+ vec3 upper=mix(vec3(.64,.08,.22),vec3(.43,.16,.65),.5+.5*sin(time*.043+x*3.9+layer*1.7));
+ vec3 color=mix(low,upper,smoothstep(.12,.40,h));
+ float extent=.68+.32*sin(clamp(x,0.,1.)*3.14159);
+ vec3 glow=color*envelope*volume*.62+low*core*.065;
+ glow+=upper*exp(-pow((h-.34)/.24,2.))*.09;
+ return glow*extent*(1.-layer*.32);
+}
+void main(){
+ vec2 uv=gl_FragCoord.xy/resolution;
+ vec2 sky=uv*vec2(resolution.x/resolution.y,1.);
+ vec3 col=mix(vec3(.035,.066,.091),vec3(.020,.031,.067),smoothstep(.08,1.,uv.y));
+ float haze=fbm(sky*vec2(2.,3.)+vec2(7.,2.));
+ col+=vec3(.020,.014,.033)*haze;
+ float st=stars(sky,230.,.984)+stars(sky,105.,.991)*.72;
+ col+=vec3(.66,.75,.91)*st*.62;
+ col+=curtain(uv,0.)+curtain(uv,1.);
+ // A continuous night sky behind the header, with only a soft edge vignette.
+ col*=1.-.17*pow(length((uv-.5)*vec2(1.15,1.)),1.4);
+ col+=vec3((hash(gl_FragCoord.xy)-.5)/255.);
+ gl_FragColor=vec4(col,1.);
+}`;
+let paused=false,phase=20,last=0,lastDraw=0,frame=0;
+const status=document.getElementById('sky-status');
+if(gl){
+ function shader(type,source){const s=gl.createShader(type);gl.shaderSource(s,source);gl.compileShader(s);if(!gl.getShaderParameter(s,gl.COMPILE_STATUS))throw Error(gl.getShaderInfoLog(s));return s;}
+ const program=gl.createProgram();gl.attachShader(program,shader(gl.VERTEX_SHADER,vertex));gl.attachShader(program,shader(gl.FRAGMENT_SHADER,fragment));gl.linkProgram(program);if(!gl.getProgramParameter(program,gl.LINK_STATUS))throw Error(gl.getProgramInfoLog(program));gl.useProgram(program);
+ const b=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,b);gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,1,-1,-1,1,-1,1,1,-1,1,1]),gl.STATIC_DRAW);
+ const p=gl.getAttribLocation(program,'position');gl.enableVertexAttribArray(p);gl.vertexAttribPointer(p,2,gl.FLOAT,false,0,0);
+ const rt=gl.getUniformLocation(program,'resolution'),tt=gl.getUniformLocation(program,'time');
+ function resize(){const d=Math.min(devicePixelRatio||1,1.35,1600/innerWidth);canvas.width=Math.round(innerWidth*d);canvas.height=Math.round(innerHeight*d);gl.viewport(0,0,canvas.width,canvas.height);render();}
+ function render(){gl.uniform2f(rt,canvas.width,canvas.height);gl.uniform1f(tt,phase);gl.drawArrays(gl.TRIANGLES,0,6);}
+ function animate(now){frame=requestAnimationFrame(animate);if(!last)last=now;const dt=Math.min((now-last)/1000,.06);last=now;if(document.hidden||paused)return;phase+=dt;if(now-lastDraw<32)return;lastDraw=now;render();}
+ addEventListener('resize',resize);resize();frame=requestAnimationFrame(animate);
+ function stopSky(){
+   if(paused)return;
+   paused=true;
+   cancelAnimationFrame(frame);
+   status.textContent='Aurora animation stopped.';
+ }
+ document.addEventListener('dblclick',e=>{e.preventDefault();stopSky();});
+ let lastTap=0,tapX=0,tapY=0;
+ document.addEventListener('pointerup',e=>{
+   if(e.pointerType==='mouse')return;
+   const now=performance.now();
+   if(lastTap>0&&now-lastTap<360&&Math.hypot(e.clientX-tapX,e.clientY-tapY)<45){stopSky();lastTap=0;}
+   else{lastTap=now;tapX=e.clientX;tapY=e.clientY;}
+ });
+ document.getElementById('sky-touch').addEventListener('keydown',e=>{
+   if(e.key==='Enter'||e.key===' '){e.preventDefault();stopSky();}
+ });
+ document.addEventListener('visibilitychange',()=>{last=0;});
+}
+</script></body></html>
