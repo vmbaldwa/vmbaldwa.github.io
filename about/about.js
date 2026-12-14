@@ -4,7 +4,7 @@ const position = document.querySelector('#photo-position');
 let current = 0;
 const photos = [
   { src: '../assets/about-bridge.png', alt: 'Vallabh at the Golden Gate Bridge at sunset', caption: '“You seeing this?”' },
-  { src: '../assets/about-bucg.jpg', alt: 'Vallabh wearing a Buffalo Undergraduate Consulting Group quarter-zip', caption: 'Prez @ <a href="https://www.linkedin.com/company/ub-bucg" target="_blank" rel="noopener noreferrer">Buffalo Undergraduate Consulting Group</a>' }
+  { src: '../assets/about-bucg.jpg', alt: 'Vallabh wearing a Buffalo Undergraduate Consulting Group quarter-zip', caption: 'Prez @ <a href="https://buffconsulting.org/" target="_blank" rel="noopener noreferrer">Buffalo Undergraduate Consulting Group</a>' }
 ];
 function showPhoto(step) {
   current = (current + step + photos.length) % photos.length;
